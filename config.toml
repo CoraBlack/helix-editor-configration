@@ -1,0 +1,33 @@
+## Expression ##
+theme = "base16_terminal"
+# theme = "everforest_dark"
+
+## Editor config ##
+[editor]
+auto-format = false
+
+[editor.statusline]
+left = ["mode", "file-name"]
+right = ["diagnostics", "selections", "position", "file-encoding"]
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.cursor-shape]
+normal = "block"
+insert = "bar"
+select = "underline"
+
+[editor.lsp]
+display-messages = true
+
+[editor.indent-guides]
+render = true
+character = "|"
+
+## Keymap setting ##
+[keys.insert]
+C-s = ":w"
+tab = "insert_tab"
+C-a = "select_all"
+C-ret = "insert_newline"

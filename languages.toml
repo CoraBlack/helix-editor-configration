@@ -1,0 +1,54 @@
+[[language]]
+name = "c-sharp"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t"}
+language-servers = ["csharp-ls"]
+
+[[language]]
+name = "cmake"
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t"}
+
+[[language]]
+name = "c"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t" }
+# config = { clangd.arguments = [ "--clang-tidy", "--header-insertion=iwyu", "-std=c++20" ] }
+
+[[language]]
+name = "cpp"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t" }
+# config = { clangd.arguments = [ "--clang-tidy", "--header-insertion=iwyu", "-std=c++20" ] }
+
+[[language]]
+name = "java"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t"}
+
+[[language]]
+name = "bash"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t"}
+
+[[language]]
+name = "jsonc"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t"}
+
+[[language]]
+name = "css"
+auto-format = false
+diagnostic-severity = "warning"
+indent = { tab-width = 4, unit = "\t"}
+
+[language-server.debugger]
+name = "lldb-debug"
+transport = "stdio"
+command = "lldb"
